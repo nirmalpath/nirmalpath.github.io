@@ -17,20 +17,28 @@
 
 
 ## AI Engineering n LLM Ops
+![LLMops](../content/LLM-Ops.png)
 
 ## Model Context Protocol
+![MCP](../content/MCP.png)
 
 ## Multimodal AI
+![Multi_Modal](../content/MultiModal.png)
 
 ## Reasoning Models
+![ReasoningAI](../content/ReasoningAI.png)
 
 ## SLM
+![SLM](../content/SLM.png)
 
 ## Fine-tuning n Customization
+![Fine-tuning](../content/FineTuning.png)
 
 ## AI Security n Governance
+![AI_Security](../content/AI_Security.png)
 
 ## AI Infra
+![AI_Infra](../content/AI_Infra.png)
 
 ## Open Source AI Ecosystem
 
